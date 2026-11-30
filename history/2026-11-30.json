@@ -1,0 +1,1718 @@
+{
+ "trade_date": "2026-11-30",
+ "seats": [
+  {
+   "alias": "沪股通",
+   "net": 4658028717.22,
+   "tier": "north",
+   "stock_count": 20
+  },
+  {
+   "alias": "自然人",
+   "net": 1257728100.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "深股通",
+   "net": 1105807947.54,
+   "tier": "north",
+   "stock_count": 18
+  },
+  {
+   "alias": "券商总部",
+   "net": 895110209.41,
+   "tier": "quant",
+   "stock_count": 29
+  },
+  {
+   "alias": "孙哥",
+   "net": 784180141.55,
+   "tier": "top",
+   "stock_count": 7
+  },
+  {
+   "alias": "高盛",
+   "net": 744354360.94,
+   "tier": "foreign",
+   "stock_count": 22
+  },
+  {
+   "alias": "摩根",
+   "net": 726867812.05,
+   "tier": "foreign",
+   "stock_count": 16
+  },
+  {
+   "alias": "江苏路",
+   "net": 566585509.14,
+   "tier": "top",
+   "stock_count": 16
+  },
+  {
+   "alias": "开源五鬼",
+   "net": 406372121.72,
+   "tier": "quant",
+   "stock_count": 12
+  },
+  {
+   "alias": "中金上海",
+   "net": -360301431.0,
+   "tier": "hot",
+   "stock_count": 11
+  },
+  {
+   "alias": "机构",
+   "net": 310238900.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国新北京",
+   "net": 286543239.0,
+   "tier": "hot",
+   "stock_count": 5
+  },
+  {
+   "alias": "国泰海通湛江万豪世家",
+   "net": 286514650.68,
+   "tier": "other",
+   "stock_count": 4
+  },
+  {
+   "alias": "陈小群",
+   "net": 202287151.26,
+   "tier": "top",
+   "stock_count": 3
+  },
+  {
+   "alias": "中信建投北京大兴金星西路",
+   "net": 199452173.64,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "新闸路",
+   "net": 190757645.05,
+   "tier": "hot",
+   "stock_count": 2
+  },
+  {
+   "alias": "中小投资者",
+   "net": 150575405.06,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国投肇庆",
+   "net": -132175022.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "作手新一",
+   "net": -122099481.76,
+   "tier": "top",
+   "stock_count": 3
+  },
+  {
+   "alias": "东莞常熟东南大道",
+   "net": -115535818.09,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投上海闵行区顾戴路",
+   "net": 99360459.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广发肇庆星湖大道",
+   "net": -89775899.15,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投杭州庆春路",
+   "net": 82787160.85,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "安贞门",
+   "net": 81922808.04,
+   "tier": "hot",
+   "stock_count": 3
+  },
+  {
+   "alias": "拉萨天团",
+   "net": -80780440.24,
+   "tier": "retail",
+   "stock_count": 28
+  },
+  {
+   "alias": "中泰深圳科苑南路",
+   "net": 78355285.59,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "国信赣州红旗大道",
+   "net": -75629960.87,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "呼家楼",
+   "net": 73779030.0,
+   "tier": "top",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通嵊州高杨路",
+   "net": -71519327.32,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰上海",
+   "net": 68516198.0,
+   "tier": "hot",
+   "stock_count": 2
+  },
+  {
+   "alias": "国泰海通深圳福华三路",
+   "net": 67209952.53,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信深圳深南中路中信大厦",
+   "net": -66053025.84,
+   "tier": "other",
+   "stock_count": 3
+  },
+  {
+   "alias": "成都帮",
+   "net": -65016896.43,
+   "tier": "hot",
+   "stock_count": 4
+  },
+  {
+   "alias": "华安北京中关村大街",
+   "net": -61882313.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "超级资金",
+   "net": -61667463.49,
+   "tier": "top",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通杭州解放东路",
+   "net": -60155198.8,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰深圳彩田路",
+   "net": 60148628.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华鑫上海徐汇区云锦路",
+   "net": 59876046.0,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "国泰海通上海松江区中山东路",
+   "net": 58155887.65,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "国海深圳中心路",
+   "net": -56507511.86,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "国泰海通上海浦东新区商城路",
+   "net": -56383420.56,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "温州帮",
+   "net": 55517579.0,
+   "tier": "hot",
+   "stock_count": 4
+  },
+  {
+   "alias": "大小说家",
+   "net": -53603157.0,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "宁波桑田路",
+   "net": 53188704.28,
+   "tier": "hot",
+   "stock_count": 2
+  },
+  {
+   "alias": "瑞银",
+   "net": 51500688.03,
+   "tier": "foreign",
+   "stock_count": 15
+  },
+  {
+   "alias": "章盟主",
+   "net": 51038569.5,
+   "tier": "top",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通北京中关村南大街",
+   "net": 50793684.63,
+   "tier": "other",
+   "stock_count": 3
+  },
+  {
+   "alias": "华龙绍兴金柯桥大道",
+   "net": -50090436.4,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广州系",
+   "net": -49990926.29,
+   "tier": "hot",
+   "stock_count": 7
+  },
+  {
+   "alias": "广发郑州农业路",
+   "net": 49644015.08,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东方财富昌都两江大道",
+   "net": 48139404.44,
+   "tier": "other",
+   "stock_count": 6
+  },
+  {
+   "alias": "中信上海虹口区溧阳路",
+   "net": 47023052.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "玉兰路",
+   "net": 46767858.7,
+   "tier": "hot",
+   "stock_count": 2
+  },
+  {
+   "alias": "厦门仙岳路",
+   "net": 46510250.0,
+   "tier": "hot",
+   "stock_count": 2
+  },
+  {
+   "alias": "华泰上海浦东新区世纪大道",
+   "net": 46355298.2,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "财通新昌江滨西路",
+   "net": -46146283.17,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "连云港巨龙南路",
+   "net": 45272642.04,
+   "tier": "hot",
+   "stock_count": 4
+  },
+  {
+   "alias": "中信上海静安区山西北路",
+   "net": -40663477.9,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "华鑫深圳",
+   "net": -40356937.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "平安深圳香蜜湖",
+   "net": -39816452.12,
+   "tier": "other",
+   "stock_count": 5
+  },
+  {
+   "alias": "国泰海通深圳海岸城海德三道",
+   "net": 36151804.0,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "华鑫上海金山",
+   "net": 35526842.23,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "华泰上海普陀区江宁路",
+   "net": -35110076.66,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通义乌丹溪北路",
+   "net": -34624993.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通上海自贸试验区第二",
+   "net": 33279048.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华鑫上海徐汇区瑞平路",
+   "net": -29760284.17,
+   "tier": "other",
+   "stock_count": 3
+  },
+  {
+   "alias": "东莞湖北",
+   "net": -27448374.68,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国投西安曲江池南路",
+   "net": 26334094.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商济南经十路",
+   "net": -25538765.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "金融街浙江",
+   "net": -25427184.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信东阳吴宁西路",
+   "net": -25395723.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "营口路",
+   "net": -23938336.39,
+   "tier": "hot",
+   "stock_count": 3
+  },
+  {
+   "alias": "国泰海通无锡湖滨路",
+   "net": -23673651.16,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国信宜宾戎州路",
+   "net": -23180787.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰北京东三环北路",
+   "net": 22740099.28,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国投上海浦东新区樱花路",
+   "net": -22532394.33,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商深圳招商大厦",
+   "net": 22405982.44,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "兴业南昌洪城路",
+   "net": -21586165.9,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东亚前海苏州",
+   "net": 20906693.04,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河青田临江东路",
+   "net": -20611816.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "方正深圳梅林路",
+   "net": -20473225.2,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "西南新疆",
+   "net": 20250527.99,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中泰湖北",
+   "net": 19839731.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东方武汉青年路",
+   "net": -19323873.46,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通镇江长江路",
+   "net": 18063087.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通上海杨浦区黄兴路",
+   "net": 17764638.41,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "平安浙江",
+   "net": 17722869.99,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "中国银河无锡梁溪路",
+   "net": 17469493.42,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投重庆汉渝路",
+   "net": -17354492.29,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "上海上海上海",
+   "net": 17288676.98,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华创北京西直门",
+   "net": 16624251.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富上海",
+   "net": 16337470.8,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "国泰海通海口国贸大道",
+   "net": -16285228.89,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "浙商宁波",
+   "net": 16212795.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河上海浦东新区上南路",
+   "net": 16113304.8,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "长江上海长宁区仙霞路",
+   "net": -15692069.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通深圳红荔西路",
+   "net": 15512631.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广发安徽",
+   "net": -15314717.38,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国盛江苏",
+   "net": -14163968.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "开源浙江",
+   "net": 12388095.53,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华龙长沙芙蓉中路",
+   "net": -12210412.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "民生宁波",
+   "net": 11318518.39,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商深圳深南大道车公庙",
+   "net": -11006992.43,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "深圳帮",
+   "net": 10991838.26,
+   "tier": "hot",
+   "stock_count": 9
+  },
+  {
+   "alias": "宁波和源路",
+   "net": 10817928.0,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "东北长沙芙蓉路",
+   "net": 10284444.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信上海宝山区同济路",
+   "net": 10182133.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "西南洛阳西苑路",
+   "net": 10062850.08,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "山西湖南",
+   "net": 9731547.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源上海浦东新区靖海路",
+   "net": -9583659.68,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信浙江",
+   "net": 9567763.4,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "光大上海淮海中路",
+   "net": -9386097.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰常州和平北路",
+   "net": -8936200.08,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源北京安定路",
+   "net": 8166019.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "杭州帮",
+   "net": 8150253.56,
+   "tier": "hot",
+   "stock_count": 10
+  },
+  {
+   "alias": "国泰海通深圳香蜜湖路",
+   "net": -7676059.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华西义乌商城大道",
+   "net": 7406703.27,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广发南京泰山路",
+   "net": -7179349.3,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源沈阳大西路",
+   "net": -6931253.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中银国际中银常州",
+   "net": -6827536.02,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国金上海浦东新区云鹃北路",
+   "net": 6580680.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投北京东城",
+   "net": 6083301.34,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "中国银河杭州丰潭路",
+   "net": -5994231.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东亚前海北京",
+   "net": -5800464.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "山西南昌凤凰中大道",
+   "net": -5514818.68,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商广州科韵路",
+   "net": -5175804.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中泰常德柳叶大道",
+   "net": -4909932.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国盛莆田学园中街",
+   "net": 4482095.37,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "平安北京望京",
+   "net": -4461796.23,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中银国际中银绍兴迪荡湖路",
+   "net": -4191680.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华宝广州花城大道",
+   "net": 4057701.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投惠州惠沙堤二路",
+   "net": -3921636.5,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "山南香曲东路",
+   "net": -3836559.59,
+   "tier": "hot",
+   "stock_count": 10
+  },
+  {
+   "alias": "东莞浙江",
+   "net": 3798072.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国信浙江互联网",
+   "net": -3791940.56,
+   "tier": "quant",
+   "stock_count": 16
+  },
+  {
+   "alias": "东莞四川",
+   "net": -3782946.24,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "苏南帮",
+   "net": 3751418.64,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河东阳十字街",
+   "net": -3721392.94,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富南京汉中路",
+   "net": 3594125.72,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "方正上海静安区延平路",
+   "net": -3561692.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投南昌紫阳大道",
+   "net": -3514369.21,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河北京陶然桥",
+   "net": 3447799.68,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广发大连中山路",
+   "net": -3437888.87,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东方张家港东环路",
+   "net": -3424477.92,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源宁波",
+   "net": 3386997.44,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河大连一德街",
+   "net": 3347856.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源南昌县澄湖北大道",
+   "net": 3271312.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河柳州友谊路",
+   "net": 3200971.01,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东海厦门嘉禾路",
+   "net": 3196000.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富佛山",
+   "net": -3147676.48,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "平安深圳深南东路罗湖商务中心",
+   "net": -3123359.79,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "光大象山丹河东路",
+   "net": -3029138.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华龙兰州静宁路",
+   "net": 2994047.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国金深圳",
+   "net": 2927927.52,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国信深圳互联网",
+   "net": 2736182.82,
+   "tier": "other",
+   "stock_count": 3
+  },
+  {
+   "alias": "国海浙江",
+   "net": -2725879.87,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通河南洛阳长兴街",
+   "net": -2652149.91,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东方上海浦东新区源深路",
+   "net": -2646761.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "长江泰安擂鼓石大街",
+   "net": -2641542.21,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "民生郑州桐柏路",
+   "net": 2629268.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国盛杭州建设三路",
+   "net": -2585098.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "金元北京",
+   "net": -2541451.79,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰常州东横街",
+   "net": 2521416.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华鑫江苏",
+   "net": -2475000.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富北京万寿路",
+   "net": -2412556.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰成都蜀金路",
+   "net": 2377234.62,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投吉安井冈山大道",
+   "net": -2375408.02,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "德邦浙江",
+   "net": -2363177.09,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华创德阳泰山南路",
+   "net": -2344347.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通西藏拉萨塔玛中路",
+   "net": 2183134.79,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "大钟亭",
+   "net": 2141793.35,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河重庆万象城",
+   "net": -2132814.11,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通牡丹江牡丹街",
+   "net": -2015015.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国金眉山大雅街",
+   "net": 1999595.26,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰广州珠江西路",
+   "net": -1924711.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源吉林",
+   "net": -1861677.2,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "华泰常熟金沙江路",
+   "net": -1824651.68,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "广发苏州苏州大道东",
+   "net": -1818667.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通宜昌沿江大道",
+   "net": -1788101.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国投上海四平路",
+   "net": -1665072.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通辽宁沈阳黄河南大街",
+   "net": 1651337.42,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "江海上海徐汇区瑞金南路",
+   "net": -1594534.19,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "方正南昌北京西路",
+   "net": 1579499.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投天津解放南路",
+   "net": -1556359.92,
+   "tier": "other",
+   "stock_count": 2
+  },
+  {
+   "alias": "中信建投北京鸿翼",
+   "net": -1547798.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "财通绍兴解放大道",
+   "net": -1500690.8,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "天风成都白衣上街",
+   "net": 1392594.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商上海牡丹江路",
+   "net": 1370491.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通深圳深南大道京基一百",
+   "net": -1356085.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通浙江上虞市民大道",
+   "net": -1244917.1,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富宿迁洪泽湖路",
+   "net": -1235258.7,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国中金财富广州",
+   "net": -1191870.32,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投北京海淀",
+   "net": 1176487.29,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "方正西安沣惠南路",
+   "net": 1094606.89,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "平安陕西",
+   "net": -912000.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "东方安徽",
+   "net": 475680.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "金融街珠海九洲大道富华里",
+   "net": 462705.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "武汉香港路",
+   "net": -349624.8,
+   "tier": "hot",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源靖江人民中路",
+   "net": 338287.42,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商北京车公庄西路",
+   "net": 248858.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国元上海斜土路",
+   "net": 235200.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通深圳人民南路",
+   "net": 235200.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通天津青年路",
+   "net": 193738.4,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国信北京",
+   "net": 193552.31,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国都北京东中街",
+   "net": -192000.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "申万宏源国际业务总部",
+   "net": -157219.8,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中信建投大连",
+   "net": -107676.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "信达广州番禺富华东路",
+   "net": 88127.72,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国信佛山南海大沥",
+   "net": 83605.67,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "中国银河深圳深业上城",
+   "net": 79873.53,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "招商上海世纪大道",
+   "net": -71579.0,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "国泰海通威海高山街",
+   "net": -70906.2,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "光大东莞南城鸿福路",
+   "net": -55199.1,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "山西临汾北洪家楼",
+   "net": -18827.6,
+   "tier": "other",
+   "stock_count": 1
+  },
+  {
+   "alias": "佛山无影脚",
+   "net": -60.84,
+   "tier": "top",
+   "stock_count": 1
+  }
+ ],
+ "stocks": [
+  {
+   "code": "600183",
+   "name": "生益科技",
+   "net": 1016592685.38
+  },
+  {
+   "code": "600498",
+   "name": "烽火通信",
+   "net": 677512909.14
+  },
+  {
+   "code": "300115",
+   "name": "长盈精密",
+   "net": 264393421.58
+  },
+  {
+   "code": "688820",
+   "name": "盛合晶微",
+   "net": 258955023.92
+  },
+  {
+   "code": "600839",
+   "name": "四川长虹",
+   "net": 242281300.63
+  },
+  {
+   "code": "002081",
+   "name": "金螳螂",
+   "net": 169120367.57
+  },
+  {
+   "code": "688485",
+   "name": "九州一轨",
+   "net": 168240382.79
+  },
+  {
+   "code": "000158",
+   "name": "常山北明",
+   "net": 167583725.28
+  },
+  {
+   "code": "301316",
+   "name": "慧博云通",
+   "net": 163011880.41
+  },
+  {
+   "code": "688195",
+   "name": "腾景科技",
+   "net": 160127180.37
+  },
+  {
+   "code": "600715",
+   "name": "文投控股",
+   "net": 158908119.0
+  },
+  {
+   "code": "688691",
+   "name": "灿芯股份",
+   "net": 158182654.43
+  },
+  {
+   "code": "688535",
+   "name": "华海诚科",
+   "net": 153568756.84
+  },
+  {
+   "code": "300339",
+   "name": "润和软件",
+   "net": -146636186.0
+  },
+  {
+   "code": "301313",
+   "name": "凡拓数创",
+   "net": 123503855.3
+  },
+  {
+   "code": "603203",
+   "name": "快克智能",
+   "net": 119957247.97
+  },
+  {
+   "code": "600280",
+   "name": "中央商场",
+   "net": 118976842.88
+  },
+  {
+   "code": "002122",
+   "name": "汇洲智能",
+   "net": -111154324.05
+  },
+  {
+   "code": "603960",
+   "name": "克来机电",
+   "net": -110701621.12
+  },
+  {
+   "code": "600467",
+   "name": "好当家",
+   "net": 108678468.28
+  },
+  {
+   "code": "603666",
+   "name": "亿嘉和",
+   "net": 107095423.63
+  },
+  {
+   "code": "002261",
+   "name": "拓维信息",
+   "net": 97777382.07
+  },
+  {
+   "code": "002298",
+   "name": "中电鑫龙",
+   "net": 90795619.0
+  },
+  {
+   "code": "601091",
+   "name": "沈鼓集团",
+   "net": 90388464.02
+  },
+  {
+   "code": "600103",
+   "name": "青山纸业",
+   "net": -88234504.64
+  },
+  {
+   "code": "603051",
+   "name": "鹿山新材",
+   "net": 83936271.08
+  },
+  {
+   "code": "000889",
+   "name": "中嘉博创",
+   "net": 83198162.74
+  },
+  {
+   "code": "300567",
+   "name": "精测电子",
+   "net": -80192791.0
+  },
+  {
+   "code": "600814",
+   "name": "杭州解百",
+   "net": -79156799.09
+  },
+  {
+   "code": "002565",
+   "name": "顺灏股份",
+   "net": 77808607.0
+  },
+  {
+   "code": "603386",
+   "name": "骏亚科技",
+   "net": 76062011.0
+  },
+  {
+   "code": "300843",
+   "name": "胜蓝股份",
+   "net": 73779030.0
+  },
+  {
+   "code": "605488",
+   "name": "福莱新材",
+   "net": 72731752.15
+  },
+  {
+   "code": "002651",
+   "name": "利君股份",
+   "net": -62491381.77
+  },
+  {
+   "code": "688827",
+   "name": "钶锐锶",
+   "net": 59195244.95
+  },
+  {
+   "code": "300663",
+   "name": "科蓝软件",
+   "net": 58775684.74
+  },
+  {
+   "code": "000530",
+   "name": "冰山冷热",
+   "net": -58258741.6
+  },
+  {
+   "code": "600520",
+   "name": "三佳科技",
+   "net": 58029712.0
+  },
+  {
+   "code": "603007",
+   "name": "顺景科技",
+   "net": 43693902.96
+  },
+  {
+   "code": "002771",
+   "name": "真视通",
+   "net": -43105200.1
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "net": -42734929.0
+  },
+  {
+   "code": "603220",
+   "name": "中贝通信",
+   "net": 39654369.83
+  },
+  {
+   "code": "002148",
+   "name": "北纬科技",
+   "net": 32233420.6
+  },
+  {
+   "code": "001219",
+   "name": "青岛食品",
+   "net": -30887315.83
+  },
+  {
+   "code": "600127",
+   "name": "金健米业",
+   "net": 30214989.8
+  },
+  {
+   "code": "688071",
+   "name": "华依科技",
+   "net": 28301490.67
+  },
+  {
+   "code": "688629",
+   "name": "华丰科技",
+   "net": 27617461.04
+  },
+  {
+   "code": "002872",
+   "name": "天圣制药",
+   "net": 27018702.14
+  },
+  {
+   "code": "600185",
+   "name": "珠免集团",
+   "net": 24087241.75
+  },
+  {
+   "code": "002685",
+   "name": "华东重机",
+   "net": -19399857.06
+  },
+  {
+   "code": "603880",
+   "name": "南卫股份",
+   "net": 17788918.4
+  },
+  {
+   "code": "603030",
+   "name": "全筑股份",
+   "net": 12168665.64
+  },
+  {
+   "code": "301718",
+   "name": "通则康威",
+   "net": -9881245.73
+  },
+  {
+   "code": "001400",
+   "name": "江顺科技",
+   "net": -9782950.0
+  },
+  {
+   "code": "920157",
+   "name": "宇特光电",
+   "net": -8527429.07
+  },
+  {
+   "code": "603373",
+   "name": "安邦护卫",
+   "net": 8324925.4
+  },
+  {
+   "code": "301697",
+   "name": "贝特利",
+   "net": 7939714.9
+  },
+  {
+   "code": "920025",
+   "name": "凯达重工",
+   "net": 4307650.91
+  },
+  {
+   "code": "920309",
+   "name": "菊乐股份",
+   "net": 4269849.1
+  },
+  {
+   "code": "301575",
+   "name": "艾芬达",
+   "net": 4248961.19
+  },
+  {
+   "code": "920067",
+   "name": "华晟智能",
+   "net": 4136276.85
+  },
+  {
+   "code": "600180",
+   "name": "*ST瑞茂",
+   "net": 3297508.0
+  },
+  {
+   "code": "600818",
+   "name": "ST中路",
+   "net": -3246969.0
+  },
+  {
+   "code": "920593",
+   "name": "鼎智科技",
+   "net": 3158607.35
+  },
+  {
+   "code": "002144",
+   "name": "宏达高科",
+   "net": -2984132.0
+  },
+  {
+   "code": "920553",
+   "name": "凯腾精工",
+   "net": 2141793.35
+  },
+  {
+   "code": "603398",
+   "name": "ST沐邦",
+   "net": 2108640.0
+  },
+  {
+   "code": "600537",
+   "name": "*ST亿晶",
+   "net": 1623557.0
+  },
+  {
+   "code": "920296",
+   "name": "文峰光电",
+   "net": -1511831.84
+  },
+  {
+   "code": "900925",
+   "name": "机电B股",
+   "net": -349624.8
+  },
+  {
+   "code": "301391",
+   "name": "卡莱特",
+   "net": -315854.73
+  },
+  {
+   "code": "200488",
+   "name": "ST晨鸣B",
+   "net": -53509.83
+  },
+  {
+   "code": "301052",
+   "name": "果麦文化",
+   "net": 0.0
+  },
+  {
+   "code": "301550",
+   "name": "斯菱智驱",
+   "net": 0.0
+  },
+  {
+   "code": "920870",
+   "name": "恒进感应",
+   "net": 0.0
+  },
+  {
+   "code": "920092",
+   "name": "汉鑫科技",
+   "net": 0.0
+  },
+  {
+   "code": "688066",
+   "name": "*ST航图",
+   "net": 0.0
+  },
+  {
+   "code": "300044",
+   "name": "*ST赛为",
+   "net": 0.0
+  },
+  {
+   "code": "000826",
+   "name": "*ST启环",
+   "net": 0.0
+  },
+  {
+   "code": "920220",
+   "name": "朗信电气",
+   "net": 0.0
+  }
+ ],
+ "market": {
+  "stock_count": 80,
+  "seat_count": 344,
+  "youzi_buy": 8660288412.5,
+  "youzi_sell": 3982390777.73,
+  "youzi_net": 4677897634.77,
+  "inst_net": 434456867.94,
+  "north_net": 5763836664.76,
+  "retail_net": -80780440.24,
+  "other_net": 1875911279.84,
+  "total_net": 12671322007.07,
+  "total_buy": 24762423845.92,
+  "quant_net": 1297690390.57,
+  "top_net": 1494103395.36,
+  "youzi_in_stocks": 51,
+  "youzi_out_stocks": 21,
+  "limit_up_count": 226,
+  "limit_up_youzi": 34,
+  "known_ratio": 0.37,
+  "known_buy_ratio": 0.35
+ }
+}
